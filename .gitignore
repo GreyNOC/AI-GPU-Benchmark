@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+dist-build/
+
+# Local benchmark output
+results/
+data/
+*.sqlite3
+*.sqlite3-journal
+
+# Node/web build leftovers
+backend/
+frontend/
+node_modules/
+.vite-cache/
+frontend/dist/
+frontend/node_modules/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets/config
+.env
+.env.*

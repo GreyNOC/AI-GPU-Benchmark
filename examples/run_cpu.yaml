@@ -1,0 +1,32 @@
+device: cpu
+warmup_runs: 1
+benchmark_runs: 2
+batch_sizes: [1]
+precision: fp32
+output_dir: results
+workloads:
+  synthetic_matmul:
+    enabled: true
+    timeout_seconds: 15
+    size: 96
+  memory_bandwidth:
+    enabled: true
+    timeout_seconds: 15
+    size: 4
+  ai_inference:
+    enabled: true
+    timeout_seconds: 20
+    size: 96
+  llm_tokens:
+    enabled: true
+    timeout_seconds: 15
+    size: 64
+  image_model:
+    enabled: false
+    timeout_seconds: 15
+    size: 224
+  visual_gpu_stress:
+    enabled: true
+    timeout_seconds: 20
+    size: 256
+    iterations: 6

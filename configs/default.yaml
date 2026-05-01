@@ -1,0 +1,32 @@
+device: auto
+warmup_runs: 1
+benchmark_runs: 3
+batch_sizes: [1, 4]
+precision: fp32
+output_dir: results
+workloads:
+  synthetic_matmul:
+    enabled: true
+    timeout_seconds: 20
+    size: 128
+  memory_bandwidth:
+    enabled: true
+    timeout_seconds: 20
+    size: 8
+  ai_inference:
+    enabled: true
+    timeout_seconds: 30
+    size: 128
+  llm_tokens:
+    enabled: true
+    timeout_seconds: 20
+    size: 96
+  image_model:
+    enabled: false
+    timeout_seconds: 15
+    size: 224
+  visual_gpu_stress:
+    enabled: true
+    timeout_seconds: 30
+    size: 512
+    iterations: 12
