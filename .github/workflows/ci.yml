@@ -32,5 +32,14 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -e '.[dev]'
 
+      - name: Compile Python sources
+        run: python -m compileall -q benchmark_engine tests
+
+      - name: Run Ruff lint
+        run: ruff check .
+
       - name: Run tests
         run: python -m pytest -q
+
+      - name: CLI smoke test
+        run: greynoc-bench --help
